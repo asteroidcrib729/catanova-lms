@@ -40,7 +40,7 @@ def install_error_handlers(application: FastAPI) -> None:
             429: "rate_limited",
             503: "service_unavailable",
         }.get(error.status_code, "http_error")
-        return _response(request, error.status_code, code, str(error.detail), error.headers)
+        return _response(request, error.status_code, code, error.detail, error.headers)
 
     @application.exception_handler(RequestValidationError)
     def request_validation(request: Request, error: RequestValidationError) -> JSONResponse:

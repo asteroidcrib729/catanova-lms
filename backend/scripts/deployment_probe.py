@@ -115,7 +115,7 @@ class DeploymentClient:
                 status = response.status
                 response_headers = cast(HTTPMessage, response.headers)
         except HTTPError as error:
-            content = cast(bytes, error.read())
+            content = error.read()
             status = error.code
             response_headers = cast(HTTPMessage, error.headers)
         except (TimeoutError, URLError) as error:
