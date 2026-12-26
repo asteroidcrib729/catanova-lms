@@ -26,8 +26,10 @@ export function getPublicApiBaseUrl(): string {
     throw new Error("Public API URLs must not contain credentials.");
   }
   if (
-    parsed.hostname.endsWith("supabase.co") ||
-    parsed.hostname.endsWith("supabase.com")
+    parsed.hostname === "supabase.co" ||
+    parsed.hostname.endsWith(".supabase.co") ||
+    parsed.hostname === "supabase.com" ||
+    parsed.hostname.endsWith(".supabase.com")
   ) {
     throw new Error(
       "The dashboard must connect to FastAPI, not directly to Supabase.",
