@@ -23,9 +23,9 @@ updates:
       timezone: "Asia/Karachi"
     open-pull-requests-limit: 5
     ignore:
-      # eslint-config-next@16.5.3 requires typescript >=4.8.4 <6.1.0.
+      # Keep TypeScript on 5.x until Next/ESLint plugins support 6.x cleanly (PR #24 failed npm ci).
       - dependency-name: "typescript"
-        versions: [">=6.1.0"]
+        versions: [">=6.0.0"]
       # Repo engines, CI, and Vercel runtime target Node.js 24.x.
       - dependency-name: "@types/node"
         versions: [">=25.0.0"]
