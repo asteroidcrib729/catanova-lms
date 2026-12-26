@@ -47,7 +47,7 @@ if ([System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture.ToString
     throw 'This pinned Render download supports Windows x64 only. Use the official CLI for your architecture.'
 }
 $cloudRenderVersion = $cloudToolchain.render.version
-$cloudRenderDirectory = Join-Path $cloudRepository ".dev-processes/tools/render-$cloudRenderVersion"
+$cloudRenderDirectory = Join-Path $cloudRepository ".local/tools/render-$cloudRenderVersion"
 $cloudRenderExecutable = Join-Path $cloudRenderDirectory 'render.exe'
 if (-not (Test-Path -LiteralPath $cloudRenderExecutable -PathType Leaf)) {
     New-Item -ItemType Directory -Path $cloudRenderDirectory -Force | Out-Null

@@ -224,7 +224,7 @@ An earlier full disposable restore rehearsal passed on 2026-10-18. After the
 owner's cleanup request, old backups/exports and local WSL data were removed.
 The replacement [backup run 39140350724](https://github.com/asteroidcrib729/catanova-lms/actions/runs/39140350724)
 contains the current production revision `9a5cf1a`. Its encrypted archive/checksum
-are retained under `.dev-processes/recovery/current-39140350724/` and in GitHub
+are retained under `.local/recovery/current-39140350724/` and in GitHub
 artifact `12141282814`. Checksum, authenticated decryption and PostgreSQL archive
 catalog checks passed; this replacement was not given a new full restore drill.
 No decrypted archive was written to disk. Its decryption identity is in

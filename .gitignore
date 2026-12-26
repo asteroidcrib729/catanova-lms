@@ -43,7 +43,7 @@ database/local/supabase/.temp/
 *.sql.gz
 
 # Local orchestration and test artifacts
-.dev-processes/
+.local/
 playwright-report/
 test-results/
 htmlcov/
