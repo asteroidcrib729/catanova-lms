@@ -1,0 +1,14 @@
+# Default owner for all files in CataNova.
+* @asteroidcrib729
+
+# Explicit ownership for security-sensitive paths.
+/.github/ @asteroidcrib729
+/SECURITY.md @asteroidcrib729
+/backend/app/api/ @asteroidcrib729
+/backend/app/security/ @asteroidcrib729
+/backend/app/postgres/ @asteroidcrib729
+/database/migrations/ @asteroidcrib729
+/deploy/ @asteroidcrib729
+/render.yaml @asteroidcrib729
+/frontend/vercel.json @asteroidcrib729
+/frontend/src/lib/api/backend-proxy.ts @asteroidcrib729

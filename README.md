@@ -4,6 +4,8 @@
 
 [![Live App](https://img.shields.io/badge/Live%20App-catanova.vercel.app-C8EE83?style=flat-square&logo=vercel&logoColor=152B29&labelColor=152B29)](https://catanova.vercel.app)
 [![CI](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/ci.yml/badge.svg)](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/ci.yml)
+[![Security](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/security.yml/badge.svg)](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/security.yml)
+[![CodeQL](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/codeql.yml/badge.svg)](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/codeql.yml)
 [![Deploy production](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/deploy-production.yml/badge.svg)](https://github.com/asteroidcrib729/catanova-lms/actions/workflows/deploy-production.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 ![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -141,6 +143,7 @@ For optional disposable PostgreSQL 17 tests, split Windows/WSL commands, full CL
 
 ## Documentation & Operations
 
+- **[SECURITY.md](SECURITY.md)** · **[CONTRIBUTING.md](CONTRIBUTING.md)** · **[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)** — Vulnerability disclosure, contributor workflow, and community guidelines
 - **[docs/CLI_AND_OPS.md](docs/CLI_AND_OPS.md)** — Complete interactive CLI reference, PowerShell setup, local PostgreSQL testing, SQLite migration/recovery overview, and dated release notes
 - **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** — Prisma Postgres connections, owner admin bootstrap, Render/Vercel setup, gated releases, and encrypted backup procedures
 - **[docs/BRAND.md](docs/BRAND.md)** — Logo, palette, typography, and Tailwind-first styling rules

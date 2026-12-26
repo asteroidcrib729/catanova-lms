@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement or new capability for CataNova.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What workflow or limitation would this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you'd like this to behave across dashboard, API, or CLI.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary area
+      options:
+        - Catalog & inventory
+        - Circulation (loans & reservations)
+        - Fines & settlements
+        - Engagement (requests & feedback)
+        - Insights & recommendations
+        - Accounts & roles
+        - Developer experience / CI
