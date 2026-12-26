@@ -33,7 +33,7 @@ Set-Location -LiteralPath $destinationRoot
 [Environment]::CurrentDirectory = $destinationRoot
 $originalUvCache = $env:UV_CACHE_DIR
 try {
-    $env:UV_CACHE_DIR = Join-Path $destinationRoot '.uv-cache'
+    $env:UV_CACHE_DIR = Join-Path $destinationRoot '.venv\.uv-cache'
     & $uvCommand.Source venv --allow-existing --no-managed-python --no-python-downloads --python 3.14 --prompt catanova-lms .venv
     if ($LASTEXITCODE -ne 0) { throw 'Folder renamed, but virtual environment refresh failed.' }
     & $uvCommand.Source sync --locked --reinstall
