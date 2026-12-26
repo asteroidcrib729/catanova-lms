@@ -143,8 +143,8 @@ jobs:
       - name: Verify plan naming and whitespace
         shell: pwsh
         run: |
-          $invalid = Get-ChildItem development-plans -File | Where-Object { $_.Name -notin @('BRAND.md', 'DEPLOYMENT.md') -and $_.Name -notmatch '^development-plan-\d{2}\.md$' }
-          if ($invalid) { throw "Invalid development plan filename: $($invalid.Name -join ', ')" }
+          $invalid = Get-ChildItem docs -File | Where-Object { $_.Name -notin @('BRAND.md', 'DEPLOYMENT.md', 'CLI_AND_OPS.md') -and $_.Name -notmatch '^development-plan-\d{2}\.md$' }
+          if ($invalid) { throw "Invalid documentation filename in docs/: $($invalid.Name -join ', ')" }
           git diff-tree --check --root HEAD
 
   ci:

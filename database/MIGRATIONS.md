@@ -25,7 +25,7 @@ marker. Managed schemas are verified, not replayed. Unmanaged targets and edited
 migration SQL fail closed. Initialization is atomic, advisory-locked and dry-run by default.
 
 For Prisma initialization and read-only verification commands, use
-[DEPLOYMENT.md](../development-plans/DEPLOYMENT.md#3-schema-management-and-security).
+[DEPLOYMENT.md](../docs/DEPLOYMENT.md#3-schema-management-and-security).
 The Prisma adapter omits only six reviewed, unsupported historical ACL
 statements; it preserves RLS and never suppresses arbitrary SQL errors. Prisma's
 owner-capable credentials cannot reproduce migration/runtime SQL-role isolation.

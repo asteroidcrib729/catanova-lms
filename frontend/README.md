@@ -1,7 +1,7 @@
 # CataNova dashboard
 
 **Catalog. Manage. Discover.** Brand constants live in `src/lib/brand.ts`; SVG marks
-and the wordmark live in `public/brand/`. See [the brand guide](../development-plans/BRAND.md).
+and the wordmark live in `public/brand/`. See [the brand guide](../docs/BRAND.md).
 
 This directory is the isolated Next.js 16 App Router dashboard in the project monorepo. It communicates only with the versioned FastAPI contract and never receives database credentials. Tailwind CSS 4 provides utility styling through the official PostCSS adapter, and React Compiler is enabled for the complete application.
 
@@ -66,7 +66,7 @@ Vercel project settings, select this directory (`frontend/`) as Root Directory, 
 and keep access to source files outside the Root Directory disabled. Configure
 server-only `BACKEND_API_URL` and `APP_ORIGIN`, leave `NEXT_PUBLIC_API_BASE_URL`
 empty, and retain the default `NEXT_PUBLIC_CSRF_COOKIE_NAME`; follow
-[`../development-plans/DEPLOYMENT.md`](../development-plans/DEPLOYMENT.md) and never add database or provider credentials here.
+[`../docs/DEPLOYMENT.md`](../docs/DEPLOYMENT.md) and never add database or provider credentials here.
 
 ## License
 

@@ -54,7 +54,7 @@ def test_exporter_change_checks_api_contract_and_frontend() -> None:
 
 def test_docs_only_change_does_not_start_code_checks() -> None:
     assert classify_paths(
-        ["README.md", "development-plans/development-plan-12.md", "database/MIGRATIONS.md"]
+        ["README.md", "docs/development-plan-12.md", "database/MIGRATIONS.md"]
     ) == {
         "backend": False,
         "database": False,

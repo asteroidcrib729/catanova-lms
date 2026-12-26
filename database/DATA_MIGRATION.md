@@ -94,6 +94,6 @@ not a production recovery objective. Provider-scale RPO/RTO, encrypted off-provi
 retention, alerting, and scheduled restore frequency must be measured and approved in
 Plans 18-19. Plan 18's provider-specific encryption, storage ownership, retention,
 clean-target rehearsal, and evidence requirements are defined in
-[`DEPLOYMENT.md`](../development-plans/DEPLOYMENT.md). The protected production
+[`DEPLOYMENT.md`](../docs/DEPLOYMENT.md). The protected production
 backup workflow encrypts archives with age; retention and recovery remain operator
 responsibilities. Do not confuse a successful archive listing with a full restore.

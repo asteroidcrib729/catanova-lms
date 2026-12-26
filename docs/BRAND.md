@@ -8,8 +8,8 @@ connected workspace that helps collections, people, and new discoveries shine.
 ## Visual identity
 
 - **Mark:** an open book inside a C-shaped orbit, lit by a four-point nova star.
-  Use [the standalone SVG](frontend/public/brand/catanova-mark.svg) at small sizes
-  and for the favicon; [the full logo](frontend/public/brand/catanova-logo.svg)
+  Use [the standalone SVG](../frontend/public/brand/catanova-mark.svg) at small sizes
+  and for the favicon; [the full logo](../frontend/public/brand/catanova-logo.svg)
   includes the wordmark and tagline. Keep the SVG proportions unchanged.
 - **Palette:** midnight ink `#152B29`, nova lime `#C8EE83`, warm paper `#F6F5EF`,
   and quiet sage. Both light and dark interfaces use the same brand accents.
