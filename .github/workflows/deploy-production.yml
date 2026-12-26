@@ -35,9 +35,8 @@ jobs:
         run: |
           test "$CONFIRMATION" = "DEPLOY-PRODUCTION"
           [[ "$REQUESTED_SHA" =~ ^[0-9a-f]{40}$ ]]
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
-          ref: ${{ inputs.commit_sha }}
           fetch-depth: 0
       - id: commit
         name: Require the exact current main commit
@@ -72,18 +71,18 @@ jobs:
       VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
       VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.verify.outputs.sha }}
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version-file: .python-version
-      - uses: astral-sh/setup-uv@v9.0.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: "0.12.9"
           enable-cache: true
           cache-dependency-glob: uv.lock
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: npm

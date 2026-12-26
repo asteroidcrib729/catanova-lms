@@ -17,6 +17,8 @@ test("retains explicit loopback-only direct development", () => {
 test.each([
   "https://api.onrender.com",
   "https://db.prisma.io",
+  "https://supabase.com",
+  "https://project.supabase.co",
   "http://user:secret@localhost:8000",
 ])(
   "does not allow hosted or credential-bearing browser configuration %s",
