@@ -11,7 +11,7 @@ databases. FastAPI connects with psycopg; Prisma ORM is not used.
 | `local/supabase/` | Optional, isolated PostgreSQL test engine configuration; not a hosted project connection |
 
 For normal preview and production connections, follow the
-[deployment guide](../development-plans/DEPLOYMENT.md). Docker and Supabase CLI
+[deployment guide](../docs/DEPLOYMENT.md). Docker and Supabase CLI
 are **not** required for hosted Prisma development.
 
 ## Optional PostgreSQL tests
@@ -73,6 +73,6 @@ There are no credentials, application records, production backups or hosted
 project links in this tracked directory. Never link this test stack to a cloud
 project or run `db push`/`db reset` against Prisma. Do not copy SQL into a second
 `supabase/migrations/` directory. Historical plans retain their original paths;
-[Plan 20](../development-plans/development-plan-20.md) records this relocation.
+[Plan 20](../docs/development-plan-20.md) records this relocation.
 
 Configuration reference: [Supabase CLI config](https://supabase.com/docs/guides/local-development/cli/config).

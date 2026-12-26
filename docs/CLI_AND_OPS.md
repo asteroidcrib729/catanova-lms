@@ -5,8 +5,8 @@ guide, database testing instructions, and dated release notes moved out of the
 top-level [README](../README.md) to keep the repository overview concise.
 
 For deployment, Prisma Postgres configuration, and production releases, see
-[DEPLOYMENT.md](../development-plans/DEPLOYMENT.md). For visual identity rules,
-see [BRAND.md](../development-plans/BRAND.md).
+[DEPLOYMENT.md](DEPLOYMENT.md). For visual identity rules,
+see [BRAND.md](BRAND.md).
 
 ---
 
@@ -86,7 +86,7 @@ local HTTP preview, then visit `http://127.0.0.1:3000`.
 
 ### Prisma hosted development
 
-[Plan 19](../development-plans/development-plan-19.md) migrated hosting to
+[Plan 19](development-plan-19.md) migrated hosting to
 Prisma Postgres, retaining FastAPI and Psycopg. Production and development
 databases remain separate. Copy `.env.development.example` to the ignored
 `.env.development` and set its private **development** direct database URL.
@@ -125,7 +125,9 @@ for ownership and compatibility rules.
 
 The default application pool has zero minimum and five maximum connections
 (three in production `render.yaml`), at most ten waiting callers, and bounded
-connection/query/lock timeouts (`.env.example` lists `LMS_DB_*` settings).
+connection/query/lock timeouts (`LMS_DB_*` settings are documented in
+`.env.development.example` and `render.yaml`; session/rate-limit/body defaults
+live in `backend/app/api/config.py`).
 
 ---
 
@@ -177,7 +179,7 @@ or `npm.cmd run format:check` to verify formatting.
 
 ## SQLite migration and PostgreSQL recovery
 
-[Plan 15](../development-plans/development-plan-15.md) provides
+[Plan 15](development-plan-15.md) provides
 `scripts/data-migration.ps1` for validated snapshot creation, inspection,
 dry-run or committed fresh-target import, custom-format logical backup
 verification, and guarded restore. Import is dry-run by default and `--commit`
@@ -257,7 +259,7 @@ lifecycle.
   ([PR #4](https://github.com/asteroidcrib729/catanova-lms/pull/4)).
   [Main CI run `39147084344`](https://github.com/asteroidcrib729/catanova-lms/actions/runs/39147084344)
   and [Deploy production run `39147255023`](https://github.com/asteroidcrib729/catanova-lms/actions/runs/39147255023)
-  passed. See [Plan 21](../development-plans/development-plan-21.md) for
+  passed. See [Plan 21](development-plan-21.md) for
   verification scope and known limits.
 - **Administrator access:** Sign in at <https://catanova.vercel.app> with your
   production administrator credentials; `/dashboard` unlocks **Accounts** and
@@ -266,7 +268,7 @@ lifecycle.
 - **Legacy retirement:** The empty Supabase source project was deleted on
   2026-10-18 after verified Prisma Postgres cutover; obsolete WSL/SQLite/text
   data and old backups were removed while retaining an encrypted current
-  production backup ([Plan 19](../development-plans/development-plan-19.md)).
+  production backup ([Plan 19](development-plan-19.md)).
 - **Accepted limitations:** Owner-capable Prisma credentials do not provide
   isolated runtime SQL roles; free-tier Render cold starts still apply;
   automated checks are not a sustained load test.

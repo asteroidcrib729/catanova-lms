@@ -103,8 +103,7 @@ flowchart LR
 | `contracts/openapi.json` | Deterministic API contract shared across backend and frontend |
 | `database/` | Canonical checksum-pinned SQL migrations (`migrations/`), runbooks, and optional isolated test engine (`local/supabase/`) |
 | `deploy/` | Non-secret environment, toolchain, Prisma, and hosting resource contracts |
-| `docs/` | Detailed [CLI & ops guide](docs/CLI_AND_OPS.md) and README screenshots (`images/`) |
-| `development-plans/` | Sequential implementation plans (`01`–`22`), [BRAND.md](development-plans/BRAND.md), and [DEPLOYMENT.md](development-plans/DEPLOYMENT.md) |
+| `docs/` | [CLI & ops guide](docs/CLI_AND_OPS.md), [BRAND.md](docs/BRAND.md), [DEPLOYMENT.md](docs/DEPLOYMENT.md), screenshots (`images/`), and numbered engineering plans (`01`–`22`) |
 | `scripts/` | PowerShell developer, check, cloud CLI, and data-migration workflows |
 | `legacy/` | Original single-file C++ reference (`LMS_PRJ_ALG.cpp`) |
 
@@ -143,15 +142,15 @@ For optional disposable PostgreSQL 17 tests, split Windows/WSL commands, full CL
 ## Documentation & Operations
 
 - **[docs/CLI_AND_OPS.md](docs/CLI_AND_OPS.md)** — Complete interactive CLI reference, PowerShell setup, local PostgreSQL testing, SQLite migration/recovery overview, and dated release notes
-- **[development-plans/DEPLOYMENT.md](development-plans/DEPLOYMENT.md)** — Prisma Postgres connections, owner admin bootstrap, Render/Vercel setup, gated releases, and encrypted backup procedures
-- **[development-plans/BRAND.md](development-plans/BRAND.md)** — Logo, palette, typography, and Tailwind-first styling rules
+- **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** — Prisma Postgres connections, owner admin bootstrap, Render/Vercel setup, gated releases, and encrypted backup procedures
+- **[docs/BRAND.md](docs/BRAND.md)** — Logo, palette, typography, and Tailwind-first styling rules
 - **[database/README.md](database/README.md)** · **[MIGRATIONS.md](database/MIGRATIONS.md)** · **[DATA_MIGRATION.md](database/DATA_MIGRATION.md)** — Schema ownership, test engine, and snapshot/restore runbooks
-- **[development-plans/](development-plans/)** — Numbered engineering history from Python revamp (Plans 01–10) through web architecture, PostgreSQL cutover, accessibility QA, and Apache-2.0 licensing (Plans 11–22)
+- **[docs/](docs/)** — Numbered engineering history from Python revamp (Plans 01–10) through web architecture, PostgreSQL cutover, accessibility QA, and Apache-2.0 licensing (Plans 11–22)
 
 ---
 
 ## Status & License
 
-Latest verified production deployment: **2026-10-18**, commit `f658f77` ([PR #4](https://github.com/asteroidcrib729/catanova-lms/pull/4)) — 224 backend and 59 frontend tests passed alongside real-browser functional, security, and accessibility checks ([Plan 21](development-plans/development-plan-21.md)). Free-tier Render cold starts and Prisma owner-capable credentials are documented accepted limitations.
+Latest verified production deployment: **2026-10-18**, commit `f658f77` ([PR #4](https://github.com/asteroidcrib729/catanova-lms/pull/4)) — 224 backend and 59 frontend tests passed alongside real-browser functional, security, and accessibility checks ([Plan 21](docs/development-plan-21.md)). Free-tier Render cold starts and Prisma owner-capable credentials are documented accepted limitations.
 
 Original CataNova code and documentation (including `legacy/LMS_PRJ_ALG.cpp`) are released under **[Apache-2.0](LICENSE)** — Copyright 2026 Faraz Hussain ([asteroidcrib729](https://github.com/asteroidcrib729)). See [NOTICE](NOTICE) for attribution and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for retained upstream asset/dependency terms.

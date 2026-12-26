@@ -90,12 +90,11 @@ def classify_paths(paths: Iterable[str]) -> Selection:
             "pyproject.toml",
             "uv.lock",
             ".python-version",
-            ".env.example",
         }:
             selection["backend"] = True
         elif path.startswith("scripts/") or path == ".gitignore":
             return _all_components()
-        elif path.startswith("development-plans/") or path.endswith((".md", ".mdx")):
+        elif path.startswith(("docs/", "development-plans/")) or path.endswith((".md", ".mdx")):
             selection["docs"] = True
         else:
             return _all_components()

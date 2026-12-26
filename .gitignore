@@ -16,7 +16,6 @@ coverage.xml
 # Environment and secret files
 .env
 .env.*
-!.env.example
 !.env.development.example
 !.env.production.example
 !**/.env.local.example
