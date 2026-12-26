@@ -44,6 +44,7 @@ namespaces = false
 
 [tool.pytest.ini_options]
 addopts = "-ra"
+cache_dir = ".venv/.pytest_cache"
 testpaths = ["backend/tests"]
 markers = ["postgres: requires an explicitly configured disposable PostgreSQL test database"]
 
@@ -54,6 +55,7 @@ python-version = "3.14"
 preset = "strict"
 
 [tool.ruff]
+cache-dir = ".venv/.ruff_cache"
 line-length = 100
 target-version = "py314"
 src = ["."]
